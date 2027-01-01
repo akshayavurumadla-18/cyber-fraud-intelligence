@@ -89,29 +89,19 @@ Start the Server:
 python -m uvicorn app:app --reload --host 127.0.0.1 --port 8000
 
 
-Open http://127.0.0.1:8000 in your browser.
+Open https://akshayavurumadla-18.github.io/cyber-fraud-intelligence/ in your browser.
 
 👥 Project Team
 
-Roll Number
+Roll Number - Name
 
-Name
+25R11A6234 - K. Vaishnavi
 
-25R11A6234
+25R11A6247 - P. Nitya
 
-K. Vaishnavi
+25R11A6251 - R. Olive Ramola
 
-25R11A6247
-
-P. Nitya
-
-25R11A6251
-
-R. Olive Ramola
-
-25R11A6264
-
-V. Akshaya
+25R11A6264 - V. Akshaya
 
 Project Guide: Dr. MV Kamal, Dean
 
